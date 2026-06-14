@@ -11,11 +11,11 @@ cities = [(500, 275), (500, 1925), (3500, 1925), (3500, 275), (2000, 1100)]
 outposts = [(500, 1100), (3500, 1100), (2000, 275), (2000, 1925), (1500, 825), (2500, 825), (2500, 1375), (1500, 1375)]
 
 # Define territories (4 corner territories as squares, 1 central as rhombus)
-territory1 = Polygon([(0, 0), (2000, 0), (2000, 550), (1000, 1100), (0, 1100)], closed=True, facecolor='gray', alpha=0.3, linewidth=180, edgecolor='black')
-territory2 = Polygon([(0, 1100), (1000, 1100), (2000, 1650), (2000, 2200), (0, 2200)], closed=True, edgecolor='black', facecolor='gray', linewidth=180, alpha=0.3)
-territory3 = Polygon([(3000, 1100), (4000, 1100), (4000, 2200), (2000, 2200), (2000, 1650)], closed=True, edgecolor='black', facecolor='gray', linewidth=180, alpha=0.3)
-territory4 = Polygon([(2000, 0), (4000, 0), (4000, 1100), (3000, 1100), (2000, 550)], closed=True, edgecolor='black', facecolor='gray', linewidth=180, alpha=0.3)
-territory5 = Polygon([(1000, 1100), (2000, 1650), (3000, 1100), (2000, 550)], closed=True, edgecolor='black', facecolor='gray', linewidth=180, alpha=0.3)
+territory1 = Polygon([(0, 0), (2000, 0), (2000, 545), (995, 1095), (0, 1095)], closed=True, facecolor='gray', alpha=0.3, linewidth=180, edgecolor='black')
+territory2 = Polygon([(0, 1105), (1005, 1105), (1995, 1655), (1995, 2200), (0, 2200)], closed=True, edgecolor='black', facecolor='gray', linewidth=180, alpha=0.3)
+territory3 = Polygon([(3005, 1105), (4000, 1105), (4000, 2200), (2005, 2200), (2005, 1655)], closed=True, edgecolor='black', facecolor='gray', linewidth=180, alpha=0.3)
+territory4 = Polygon([(2005, 0), (4000, 0), (4000, 1095), (3005, 1095), (2005, 545)], closed=True, edgecolor='black', facecolor='gray', linewidth=180, alpha=0.3)
+territory5 = Polygon([(1005, 1100), (2000, 1645), (2995, 1100), (2000, 555)], closed=True, edgecolor='black', facecolor='gray', linewidth=180, alpha=0.3)
 
 # Add territories
 ax.add_patch(territory1)
